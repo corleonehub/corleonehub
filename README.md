@@ -39,7 +39,7 @@
 ## The shipping calendar
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/heatmap?username=corleonehub&theme=satan" alt="corleonehub contribution activity" />
+  <img src="./profile-3d-contrib/profile-night-green.svg" alt="corleonehub 3D contribution city" />
 </p>
 
 ## Work with me
